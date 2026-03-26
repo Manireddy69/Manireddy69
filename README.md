@@ -43,7 +43,6 @@ class ManiReddy:
 ```
 ╔══════════════════════════════════════════════════════════════════╗
 ║  🔭  Currently building → Visual AI Math Learning Platform      ║
-║  🎯  Goal → GATE CS 2025 (yes, this time FOR REAL)              ║
 ║  📖  Learning → Deep Learning theory + Linear Algebra (again)   ║
 ║  🤝  Open to → Collaborations on AI/ML & EdTech projects        ║
 ║  ⚡  Fun fact → I debug with print() and feel zero shame        ║
@@ -82,14 +81,13 @@ class ManiReddy:
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Manireddy69&show_icons=true&theme=vision-friendly-dark&hide_border=true&bg_color=0D1117&title_color=00FFB3&icon_color=00FFB3&text_color=C9D1D9"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manireddy69&layout=compact&theme=vision-friendly-dark&hide_border=true&bg_color=0D1117&title_color=00FFB3&text_color=C9D1D9"/>
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Manireddy69&theme=github_dark"/>
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Manireddy69&theme=github_dark"/>
 </div>
 
 <div align="center">
   <img src="https://nirzak-streak-stats.vercel.app/?user=Manireddy69&theme=vision-friendly-dark&hide_border=true&background=0D1117&ring=00FFB3&fire=00FFB3&currStreakLabel=00FFB3"/>
 </div>
-
 ---
 
 ## 🌱 Currently Growing
