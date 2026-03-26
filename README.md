@@ -27,8 +27,6 @@ class ManiReddy:
         self.location    = "India 🇮🇳"
         self.passion     = ["Mathematics", "Machine Learning", "Visual Education"]
         self.current     = "Building a visual platform for AI math 🏗️"
-        self.mission     = "GATE 2025 — third time's the charm ✨"
-        self.fun_fact    = "SQL queries work on first try 0.01% of the time"
 
     def say_hi(self):
         print("Thanks for visiting! Let's build something cool 🚀")
